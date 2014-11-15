@@ -69,7 +69,7 @@
 - `tableName` 表名
 - `definition`创建表需要的定义参数，例如：
 
-  ```
+  ```c#
   List<string> de = new List<string>
   {
   "id INTEGER PRIMARY KEY",
@@ -90,7 +90,7 @@
 - `tableName` 表名
 - `data` 待插入数据，例如：
 
-  ```
+  ```c#
   var data = new Dictionary<string, object>
   {
   //{"id", null},//主键自增长字段，不需要设置
@@ -105,7 +105,7 @@
 - `tableName` 表名
 - `data` 待更新数据，例如：
 
-  ```
+  ```c#
   var data = new Dictionary<string, object>
   {
   //{"id", null},//主键自增长字段，不需要设置
@@ -115,7 +115,7 @@
   ```
 - `where` 更新条件，例如：
 
-  ```
+  ```c#
   var where = new KeyValuePair<string, object>("id",10);
   ```
 - 如果更新成功，返回true 
@@ -125,7 +125,7 @@
 - `tableName` 表名
 - `where` 删除条件，例如：
 
-  ```
+  ```c#
   var where = new KeyValuePair<string, object>("id",10);
   ```
 - 如果删除成功，返回true
