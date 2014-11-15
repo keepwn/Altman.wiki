@@ -1,6 +1,6 @@
-常见接口
+# Altman.Plugin.Interface.IHost
+主要包括由宿主程序Host提供的一些功能，包括App，Core，Ui和Database，共4个部分
 
-# Altman.Plugin.Interface
 ## IHost.App
 
 ### Version AppVersion { get; }
