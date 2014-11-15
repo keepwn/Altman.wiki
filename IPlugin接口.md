@@ -1,7 +1,7 @@
 # Altman.Plugin.Interface.IPlugin
 在Altman中，插件主要是由`IControlPlugin`接口或`IFormPlugin`接口来实现
-若插件继承于`IControlPlugin`，则插件将显示在标签页中
-若插件继承于`IFormPlugin`，则插件将以窗体形式显示
+- 若插件继承于`IControlPlugin`，则插件将显示在标签页中
+- 若插件继承于`IFormPlugin`，则插件将以窗体形式显示
 
 ## Altman.Plugin.Interface.IPlugin.IControlPlugin
 ### IPluginInfo PluginInfo { get; }
