@@ -1,6 +1,6 @@
 1. 新建一个C#类库工程，命名为Test_DoNetPlugin。
 2. 添加引用`Altman.Plugin.dll`和`Eto.dll`，请不要引用`System.Windows.Forms.dll`。
-3. 新建类PluginInfo.cs，继承于`IPluginInfo`，用于实现插件信息。
+3. 新建类PluginInfo.cs，继承于`IPluginInfo`，用于定义插件信息。
 
   ```c#
 using System.Reflection;
@@ -34,7 +34,7 @@ namespace Test_DoNetPlugin
     }
 }
   ```
-4. 新建类PluginSetting.cs，继承于`IPluginSetting`，用于实现插件配置。其中：
+4. 新建类PluginSetting.cs，继承于`IPluginSetting`，用于定义插件配置。其中：
   - `IsAutoLoad` 用于设置插件是否需要自动加载；
   - `IndexInList` 用于设置插件出现在Plugins菜单中的位置
   - `LoadPath` 用于设置插件装载点，默认为空，如果需要作为某个插件的子插件，则可以填写为父插件名。
