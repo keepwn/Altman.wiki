@@ -12,6 +12,7 @@
 
 ### object Show(PluginParameter param);
 - 加载界面
+- `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
 - 返回类型为`Panel`
 
 ## Altman.Plugin.Interface.IPlugin.IFormPlugin
@@ -23,6 +24,7 @@
 
 ### object Show(PluginParameter param);
 - 加载界面
+- `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
 - 返回类型为`IForm`
 
 ## Altman.Plugin.Interface.IPluginInfo
