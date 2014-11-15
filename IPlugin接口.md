@@ -1,5 +1,29 @@
 # Altman.Plugin.Interface.IPlugin
-用于定义插件的接口
+在Altman中，插件主要是由`IControlPlugin`接口或`IFormPlugin`接口来实现
+若插件继承于`IControlPlugin`，则插件将显示在标签页中
+若插件继承于`IFormPlugin`，则插件将以窗体形式显示
+
+## Altman.Plugin.Interface.IPlugin.IControlPlugin
+### IPluginInfo PluginInfo { get; }
+- 插件基本信息
+
+### IPluginSetting PluginSetting { get; }
+- 插件基本配置
+
+### object Show(PluginParameter param);
+- 加载界面
+- 返回类型为`Panel`
+
+## Altman.Plugin.Interface.IPlugin.IFormPlugin
+### IPluginInfo PluginInfo { get; }
+- 插件基本信息
+
+### IPluginSetting PluginSetting { get; }
+- 插件基本配置
+
+### object Show(PluginParameter param);
+- 加载界面
+- 返回类型为`IForm`
 
 ## Altman.Plugin.Interface.IPluginInfo
 用于定义插件的基本信息
@@ -19,7 +43,12 @@
 - 描述
 
 ## Altman.Plugin.Interface.IPluginSetting
+用于定义插件的基本配置
+### bool IsAutoLoad { get; }
+- 是否自动加载
 
+### int IndexInList { get; }
+- 排列顺序的比重，越小越靠前
 
-
-## Altman.Plugin.Interface.IPlugin
+### string LoadPath { get; }
+- 插件装载点，默认为空，如果需要作为子插件，则可以填写父插件名。
