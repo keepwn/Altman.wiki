@@ -2,7 +2,7 @@
 2. 添加引用`Altman.Plugin.dll`和`Eto.dll`，请不要引用`System.Windows.Forms.dll`。
 3. 新建类PluginInfo.cs，继承于`IPluginInfo`，用于实现插件信息。
 
-  ```
+  ```c#
 using System.Reflection;
 using Altman.Plugin;
 using Altman.Plugin.Interface;
@@ -39,7 +39,7 @@ namespace Test_DoNetPlugin
   - `IndexInList` 用于设置插件出现在Plugins菜单中的位置
   - `LoadPath` 用于设置插件装载点，默认为空，如果需要作为某个插件的子插件，则可以填写为父插件名。
 
-  ```
+  ```c#
 using Altman.Plugin;
 using Altman.Plugin.Interface;
 
@@ -72,7 +72,7 @@ namespace Test_DoNetPlugin
   - `Load()` 用于插件初始化，由框架默认调用，当插件构造函数初始化完毕后，将自动调用该方法。经常用于插件的初始化操作，如果初始化正常，则返回true，默认为true
   - `Show(PluginParameter data)` 用于显示插件。参数类型为`PluginParameter`，返回类型为`Panel`或`Form`
 
-  ```
+  ```c#
 using System.ComponentModel.Composition;
 using Altman.Plugin;
 using Altman.Plugin.Interface;
@@ -122,7 +122,7 @@ namespace Test_DoNetPlugin
 }
   ```
 6. 新建类DoNetPluginTest.cs，继承于`Panel`，用于实现插件界面。
-  ```
+  ```c#
 using System;
 using System.Text;
 using Altman.Plugin;
