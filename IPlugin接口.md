@@ -10,10 +10,18 @@
 ### IPluginSetting PluginSetting { get; }
 - 插件基本配置
 
+### bool Load();
+- 加载
+- 由框架默认调用，当插件构造函数初始化完毕后，将自动调用该方法
+- 经常用于插件的初始化操作，如果初始化正常，则返回true，默认为true
+
 ### object Show(PluginParameter param);
 - 加载界面
 - `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
 - 返回类型为`Panel`
+
+### void Dispose();
+- 销毁
 
 ## Altman.Plugin.Interface.IPlugin.IFormPlugin
 ### IPluginInfo PluginInfo { get; }
@@ -22,10 +30,18 @@
 ### IPluginSetting PluginSetting { get; }
 - 插件基本配置
 
+### bool Load();
+- 加载
+- 由框架默认调用，当插件构造函数初始化完毕后，将自动调用该方法
+- 经常用于插件的初始化操作，如果初始化正常，则返回true，默认为true
+
 ### object Show(PluginParameter param);
 - 加载界面
 - `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
 - 返回类型为`IForm`
+
+### void Dispose();
+- 销毁
 
 ## Altman.Plugin.Interface.IPluginInfo
 用于定义插件的基本信息
