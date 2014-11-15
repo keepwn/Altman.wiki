@@ -17,7 +17,7 @@
 
 ### object Show(PluginParameter param);
 - 加载界面
-- `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
+- `param` 类型为`PluginParameter`，调用插件时用于传递参数
 - 返回类型为`Panel`
 
 ### void Dispose();
@@ -37,7 +37,7 @@
 
 ### object Show(PluginParameter param);
 - 加载界面
-- `param` 类型为`PluginParameter`，具体使用方法详见[插件开发](https://github.com/keepwn/Altman/wiki/插件开发/)
+- `param` 类型为`PluginParameter`，调用插件时用于传递参数
 - 返回类型为`IForm`
 
 ### void Dispose();
