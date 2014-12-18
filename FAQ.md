@@ -1,4 +1,4 @@
-1. Q: 在kali下运行程序的时候报如下错误：
+1. Q: 在kali\ubuntu下运行程序的时候报如下错误：
 
   ``` C#
 Unhandled Exception:
