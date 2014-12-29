@@ -29,6 +29,7 @@
     - 类似于浏览器的显示编码
     - 如果返回的结果出现乱码，请修改`WebCoding`
   - `Default` 恢复Shell的高级配置
+  - 高级配置使用ini格式，以#开头表示注释行
   - 配置局部HttpHeader
     - 基本模板类型为：
     ```ini
@@ -41,13 +42,7 @@
     - 配置的HttpHeader作用范围为局部，只作用于当前Webshell
     - 如果同时还在Altman的配置中设置了全局HttpHeader，那么优先级`局部HttpHeader`大于`全局HttpHeader`
   - 配置数据库连接字符串
-    - 基本模板类型为：
-    ```ini
-    [SqlConnection]
-    type=mysql_oledb
-    conn=Provider=MySQLProv; Data Source=mydb; User Id=user; Password=passwd;
-    ```
-    或
+    - 常见模板类型有：
     ```ini
     [SqlConnection]
     type=mysql_oledb
@@ -55,10 +50,6 @@
     ```
     - `type`为数据库类型
     - `conn`为连接字符串，具体格式可能会因为`type`的不同而不同
-
-### Webshell高级配置
-- 高级配置使用ini格式，以#开头表示注释行
-
 
 ## 其他
 - 支持对Webshell数据进行其他操作，功能入口`右键菜单`
