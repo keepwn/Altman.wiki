@@ -1,10 +1,11 @@
 ## About
-**Altman3**是一款渗透测试软件。
+**Altman3**是一款渗透测试软件
 
 ## Using Plugins
-- [[Plugin_ShellManager]] -Shell管理插件
-- [[Plugin_ShellCmder]] -命令执行插件
-- [[Plugin_FileManager]] -文件管理插件
+- [[Plugin_ShellManager]]    -Shell管理插件
+- [[Plugin_ShellCmder]]      -命令执行插件
+- [[Plugin_FileManager]]     -文件管理插件
+- [[Plugin_DbManager]]       -数据库管理插件
 
 ## Develop Plugins
 - [[IHost接口]] -介绍IHost接口，提供给插件使用的接口
