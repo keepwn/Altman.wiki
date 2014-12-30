@@ -1,5 +1,8 @@
 # 基本介绍
-实现Webshell的新增、修改和删除等管理功能。
+- 实现Webshell的新增、修改和删除等管理功能
+- 功能入口：
+  - `Plugins`->`ShellManager`-`Show`
+  - 默认载入的`ShellManager`标签页
 
 # 基本操作
 ## 导入导出
@@ -60,4 +63,3 @@
 - 点击`Copy ServerCode`，可以复制选中Webshell所对应的服务端代码
   - e.g. `phpEval`类型的Webshell对应的服务端代码为`<?php @eval($_POST[a])?>`
 - 右键菜单最下方的为Webshell的插件模块，点击即可使用
-
