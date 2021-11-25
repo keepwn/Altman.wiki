@@ -1,4 +1,10 @@
 # 基本介绍
+
+**[下載安裝程序](https://linkify.me/z3AzH4Q)** |
+[主頁](http://github.com/bmatzelle/gow/wiki) |
+[常問問題](https://github.com/bmatzelle/gow/wiki/faq)
+
+
 - 实现插件的安装、更新和卸载等功能
 - 功能入口`Plugins`->`PluginManager`
 
